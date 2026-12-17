@@ -113,7 +113,8 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## 9. Live Deployment & Portfolio Links
 
-- **Live App (Vercel):** `https://YOUR-CODEATLAS-APP.vercel.app` *(update after deploying)*
+- **Live App (Vercel):** https://codeatlas-ai-gamma.vercel.app
+- **GitHub Repository:** https://github.com/Harshsurana-hub/codeatlas-ai
 - **Personal Portfolio Domain:** `https://YOURNAME.dev` *(deploy `portfolio/index.html` and connect your domain)*
 - **YouTube Walkthrough (5–10 min):** `https://youtube.com/watch?v=YOUR_VIDEO_ID`
 
