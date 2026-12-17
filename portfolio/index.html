@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>Harsh Surana — Full-Stack &amp; AI Developer</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #09090b;
+        --card: #18181b;
+        --border: #27272a;
+        --text: #f4f4f5;
+        --muted: #a1a1aa;
+        --accent: #22d3ee;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+      .container {
+        max-width: 880px;
+        margin: 0 auto;
+        padding: 4rem 1.5rem;
+      }
+      .badge {
+        display: inline-block;
+        padding: 0.25rem 0.75rem;
+        border-radius: 999px;
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: var(--accent);
+        background: rgba(34, 211, 238, 0.1);
+        border: 1px solid rgba(34, 211, 238, 0.3);
+      }
+      h1 {
+        font-size: clamp(2rem, 5vw, 3rem);
+        margin: 1rem 0 0.75rem;
+        letter-spacing: -0.02em;
+      }
+      .lead {
+        color: var(--muted);
+        font-size: 1.1rem;
+        max-width: 640px;
+      }
+      .section-title {
+        margin-top: 3.5rem;
+        margin-bottom: 1rem;
+        font-size: 0.85rem;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--muted);
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 1.75rem;
+      }
+      .card h2 {
+        margin: 0 0 0.5rem;
+        font-size: 1.35rem;
+      }
+      .card p {
+        color: var(--muted);
+        margin: 0 0 1.25rem;
+      }
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-bottom: 1.5rem;
+      }
+      .tag {
+        font-size: 0.75rem;
+        padding: 0.2rem 0.6rem;
+        border-radius: 6px;
+        background: #27272a;
+        color: #e4e4e7;
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+      }
+      .btn {
+        display: inline-block;
+        padding: 0.65rem 1.15rem;
+        border-radius: 10px;
+        font-size: 0.9rem;
+        font-weight: 600;
+        text-decoration: none;
+        transition: opacity 0.15s;
+      }
+      .btn:hover {
+        opacity: 0.88;
+      }
+      .btn-primary {
+        background: var(--accent);
+        color: #09090b;
+      }
+      .btn-secondary {
+        border: 1px solid var(--border);
+        color: var(--text);
+        background: #09090b;
+      }
+      footer {
+        margin-top: 4rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--border);
+        color: var(--muted);
+        font-size: 0.85rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <span class="badge">Full-Stack &amp; AI Engineer</span>
+      <h1>Harsh Surana</h1>
+      <p class="lead">
+        Building developer tools, AI-powered web applications, and knowledge-graph systems.
+        Below is my featured AI-Powered Startup Replication Challenge project.
+      </p>
+
+      <div class="section-title">Featured Project</div>
+      <article class="card">
+        <h2>CodeAtlas AI — Codebase Knowledge Graph &amp; Graph-RAG Explorer</h2>
+        <p>
+          Inspired by <strong>Graphify (YC Summer 2026)</strong>. CodeAtlas AI parses any public
+          GitHub repository into an interactive dependency knowledge graph, runs 2-hop Graph-RAG
+          architectural Q&amp;A with live node highlighting, and computes Blast-Radius impact analysis
+          before code changes ship.
+        </p>
+        <div class="tags">
+          <span class="tag">Next.js</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">React Flow</span>
+          <span class="tag">Gemini 2.5 Flash</span>
+          <span class="tag">Supabase (PostgreSQL)</span>
+          <span class="tag">Graph-RAG</span>
+        </div>
+        <div class="actions">
+          <!-- Replace # with your deployed Vercel URL and GitHub URL -->
+          <a class="btn btn-primary" href="https://YOUR-CODEATLAS-APP.vercel.app" target="_blank" rel="noreferrer">
+            Launch Live App
+          </a>
+          <a class="btn btn-secondary" href="https://github.com/YOUR_USERNAME/codeatlas-ai" target="_blank" rel="noreferrer">
+            View GitHub Repo
+          </a>
+          <a class="btn btn-secondary" href="https://youtube.com/watch?v=YOUR_VIDEO_ID" target="_blank" rel="noreferrer">
+            Watch Demo Video
+          </a>
+        </div>
+      </article>
+
+      <footer>
+        Personal Developer Domain &bull; Built with Next.js, TypeScript &amp; Gemini AI
+      </footer>
+    </main>
+  </body>
+</html>
