@@ -25,3 +25,26 @@ create table if not exists public.analyses (
 );
 
 create index if not exists analyses_repo_id_idx on public.analyses (repo_id);
+
+alter table public.repos enable row level security;
+alter table public.analyses enable row level security;
+
+create policy "Allow public read repos"
+  on public.repos for select
+  to anon, authenticated
+  using (true);
+
+create policy "Allow public insert repos"
+  on public.repos for insert
+  to anon, authenticated
+  with check (true);
+
+create policy "Allow public read analyses"
+  on public.analyses for select
+  to anon, authenticated
+  using (true);
+
+create policy "Allow public insert analyses"
+  on public.analyses for insert
+  to anon, authenticated
+  with check (true);
